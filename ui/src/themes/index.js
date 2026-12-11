@@ -28,6 +28,7 @@ import TokyoNightLightTheme from './tokyoNightLight'
 import TokyoNightTheme from './tokyoNight'
 import SolarizedDarkTheme from './solarizedDark'
 import SolarizedLightTheme from './solarizedLight'
+import VinylNightTheme from './vinylNight'
 
 export default {
   // Classic default themes
@@ -63,4 +64,5 @@ export default {
   SquiddiesGlassTheme,
   TokyoNightLightTheme,
   TokyoNightTheme,
+  VinylNightTheme,
 }
